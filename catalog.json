@@ -1,0 +1,961 @@
+{
+ "version": "2026.12.11",
+ "minApp": "1.1.0",
+ "updated": "11/12/2026",
+ "note": "Qiymatlar ishlab chiqaruvchilarning rasmiy datasheet'laridan olingan",
+ "panels": [
+  {
+   "id": "longi-lr7-72hgd-610m",
+   "brand": "LONGi",
+   "model": "Hi-MO 7 LR7-72HGD-610M",
+   "p": 610,
+   "tech": "TOPCon",
+   "voc": 52.55,
+   "vmp": 44.11,
+   "isc": 14.69,
+   "imp": 13.83,
+   "bVoc": -0.23,
+   "gPmax": -0.28,
+   "len": 2382,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 30
+  },
+  {
+   "id": "longi-lr7-72hvh-640m",
+   "brand": "LONGi",
+   "model": "Hi-MO X10 LR7-72HVH-640M",
+   "p": 640,
+   "tech": "BC",
+   "voc": 53.7,
+   "vmp": 44.36,
+   "isc": 15.13,
+   "imp": 14.43,
+   "bVoc": -0.2,
+   "gPmax": -0.26,
+   "len": 2382,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 30
+  },
+  {
+   "id": "longi-lr7-72hvh-650m",
+   "brand": "LONGi",
+   "model": "Hi-MO X10 LR7-72HVH-650M",
+   "p": 650,
+   "tech": "BC",
+   "voc": 53.9,
+   "vmp": 44.56,
+   "isc": 15.29,
+   "imp": 14.59,
+   "bVoc": -0.2,
+   "gPmax": -0.26,
+   "len": 2382,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 30
+  },
+  {
+   "id": "longi-lr8-66hyd-670m",
+   "brand": "LONGi",
+   "model": "Hi-MO 9 LR8-66HYD-670M",
+   "p": 670,
+   "tech": "BC",
+   "voc": 50.12,
+   "vmp": 41.38,
+   "isc": 16.86,
+   "imp": 16.19,
+   "bVoc": -0.2,
+   "gPmax": -0.26,
+   "len": 2382,
+   "wid": 1134,
+   "th": 30,
+   "fuse": null
+  },
+  {
+   "id": "jinko-jkm620n-78hl4-v",
+   "brand": "Jinko",
+   "model": "Tiger Neo JKM620N-78HL4-V",
+   "p": 620,
+   "tech": "TOPCon",
+   "voc": 55.55,
+   "vmp": 45.79,
+   "isc": 14.25,
+   "imp": 13.54,
+   "bVoc": -0.25,
+   "gPmax": -0.29,
+   "len": 2465,
+   "wid": 1134,
+   "th": 35,
+   "fuse": 30
+  },
+  {
+   "id": "jinko-jkm620n-78hl4-bdv",
+   "brand": "Jinko",
+   "model": "Tiger Neo JKM620N-78HL4-BDV",
+   "p": 620,
+   "tech": "TOPCon",
+   "voc": 55.58,
+   "vmp": 45.93,
+   "isc": 14.19,
+   "imp": 13.5,
+   "bVoc": -0.25,
+   "gPmax": -0.3,
+   "len": 2465,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 30
+  },
+  {
+   "id": "ja-jam72d40-605lb",
+   "brand": "JA Solar",
+   "model": "JAM72D40-605/LB",
+   "p": 605,
+   "tech": "TOPCon",
+   "voc": 52.6,
+   "vmp": 43.94,
+   "isc": 14.53,
+   "imp": 13.77,
+   "bVoc": -0.25,
+   "gPmax": -0.29,
+   "len": 2333,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 30
+  },
+  {
+   "id": "longi-lr5-72hth-580m",
+   "brand": "LONGi",
+   "model": "Hi-MO 6 LR5-72HTH-580M",
+   "p": 580,
+   "voc": 52.21,
+   "vmp": 44.06,
+   "isc": 14.2,
+   "imp": 13.17,
+   "bVoc": -0.23,
+   "gPmax": -0.29,
+   "len": 2278,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 25
+  },
+  {
+   "id": "longi-lr5-72hph-550m",
+   "brand": "LONGi",
+   "model": "Hi-MO 5 LR5-72HPH-550M",
+   "p": 550,
+   "voc": 49.8,
+   "vmp": 41.95,
+   "isc": 14,
+   "imp": 13.12,
+   "bVoc": -0.265,
+   "gPmax": -0.34,
+   "len": 2256,
+   "wid": 1133,
+   "th": 35,
+   "fuse": 25
+  },
+  {
+   "id": "jinko-jkm580n-72hl4-v",
+   "brand": "Jinko",
+   "model": "Tiger Neo JKM580N-72HL4-V",
+   "p": 580,
+   "voc": 51.02,
+   "vmp": 42.37,
+   "isc": 14.47,
+   "imp": 13.69,
+   "bVoc": -0.25,
+   "gPmax": -0.29,
+   "len": 2278,
+   "wid": 1134,
+   "th": 35,
+   "fuse": 25
+  },
+  {
+   "id": "jinko-jkm550m-72hl4-v",
+   "brand": "Jinko",
+   "model": "Tiger Pro JKM550M-72HL4-V",
+   "p": 550,
+   "voc": 49.62,
+   "vmp": 40.9,
+   "isc": 14.03,
+   "imp": 13.45,
+   "bVoc": -0.28,
+   "gPmax": -0.35,
+   "len": 2274,
+   "wid": 1134,
+   "th": 35,
+   "fuse": 25
+  },
+  {
+   "id": "ja-jam72d40-580mb",
+   "brand": "JA Solar",
+   "model": "JAM72D40-580/MB",
+   "p": 580,
+   "voc": 51.95,
+   "vmp": 44.02,
+   "isc": 13.84,
+   "imp": 13.17,
+   "bVoc": -0.25,
+   "gPmax": -0.29,
+   "len": 2278,
+   "wid": 1134,
+   "th": 30,
+   "fuse": 25
+  }
+ ],
+ "inverters": [
+  {
+   "id": "hw-sun2000-5ktl-l1",
+   "brand": "Huawei",
+   "model": "SUN2000-5KTL-L1",
+   "type": "ongrid",
+   "bat": true,
+   "kw": 5,
+   "ph": 1,
+   "vmax": 600,
+   "mpMin": 90,
+   "mpMax": 560,
+   "vStart": 100,
+   "mppt": [
+    {
+     "imax": 12.5,
+     "iscmax": 18,
+     "str": 1
+    },
+    {
+     "imax": 12.5,
+     "iscmax": 18,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "hw-sun2000-5ktl-m1",
+   "brand": "Huawei",
+   "model": "SUN2000-5KTL-M1",
+   "type": "ongrid",
+   "bat": true,
+   "kw": 5,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 140,
+   "mpMax": 980,
+   "vStart": 200,
+   "mppt": [
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    },
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "hw-sun2000-8ktl-m1",
+   "brand": "Huawei",
+   "model": "SUN2000-8KTL-M1",
+   "type": "ongrid",
+   "bat": true,
+   "kw": 8,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 140,
+   "mpMax": 980,
+   "vStart": 200,
+   "mppt": [
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    },
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "hw-sun2000-10ktl-m1",
+   "brand": "Huawei",
+   "model": "SUN2000-10KTL-M1",
+   "type": "ongrid",
+   "bat": true,
+   "kw": 10,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 140,
+   "mpMax": 980,
+   "vStart": 200,
+   "mppt": [
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    },
+    {
+     "imax": 13.5,
+     "iscmax": 19.5,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "deye-sun-5k-sg03lp1",
+   "brand": "Deye",
+   "model": "SUN-5K-SG03LP1-EU",
+   "type": "hybrid",
+   "bat": true,
+   "batV": 48,
+   "batA": 120,
+   "kw": 5,
+   "ph": 1,
+   "vmax": 500,
+   "mpMin": 150,
+   "mpMax": 425,
+   "vStart": 125,
+   "mppt": [
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    },
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "deye-sun-6k-sg03lp1",
+   "brand": "Deye",
+   "model": "SUN-6K-SG03LP1-EU",
+   "type": "hybrid",
+   "bat": true,
+   "batV": 48,
+   "batA": 135,
+   "kw": 6,
+   "ph": 1,
+   "vmax": 500,
+   "mpMin": 150,
+   "mpMax": 425,
+   "vStart": 125,
+   "mppt": [
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    },
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "deye-sun-8k-sg04lp3",
+   "brand": "Deye",
+   "model": "SUN-8K-SG04LP3-EU",
+   "type": "hybrid",
+   "bat": true,
+   "batV": 48,
+   "batA": 190,
+   "kw": 8,
+   "ph": 3,
+   "vmax": 800,
+   "mpMin": 200,
+   "mpMax": 650,
+   "vStart": 160,
+   "mppt": [
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    },
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "deye-sun-10k-sg04lp3",
+   "brand": "Deye",
+   "model": "SUN-10K-SG04LP3-EU",
+   "type": "hybrid",
+   "bat": true,
+   "batV": 48,
+   "batA": 210,
+   "kw": 10,
+   "ph": 3,
+   "vmax": 800,
+   "mpMin": 200,
+   "mpMax": 650,
+   "vStart": 160,
+   "mppt": [
+    {
+     "imax": 26,
+     "iscmax": 34,
+     "str": 2
+    },
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "deye-sun-12k-sg04lp3",
+   "brand": "Deye",
+   "model": "SUN-12K-SG04LP3-EU",
+   "type": "hybrid",
+   "bat": true,
+   "batV": 48,
+   "batA": 240,
+   "kw": 12,
+   "ph": 3,
+   "vmax": 800,
+   "mpMin": 200,
+   "mpMax": 650,
+   "vStart": 160,
+   "mppt": [
+    {
+     "imax": 26,
+     "iscmax": 34,
+     "str": 2
+    },
+    {
+     "imax": 13,
+     "iscmax": 17,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "sg-sg10rt",
+   "brand": "Sungrow",
+   "model": "SG10RT",
+   "type": "ongrid",
+   "bat": false,
+   "kw": 10,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 160,
+   "mpMax": 1000,
+   "vStart": 180,
+   "mppt": [
+    {
+     "imax": 25,
+     "iscmax": 32,
+     "str": 2
+    },
+    {
+     "imax": 12.5,
+     "iscmax": 16,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "solax-x3-hyb-10-p",
+   "brand": "SolaX",
+   "model": "X3-HYB-10.0-P (G4 PRO)",
+   "type": "hybrid",
+   "bat": true,
+   "batV": "HV",
+   "batA": 50,
+   "kw": 10,
+   "ph": 3,
+   "vmax": 1000,
+   "mpMin": 110,
+   "mpMax": 950,
+   "vStart": 120,
+   "mppt": [
+    {
+     "imax": 20,
+     "iscmax": 25,
+     "str": 1
+    },
+    {
+     "imax": 20,
+     "iscmax": 25,
+     "str": 1
+    },
+    {
+     "imax": 20,
+     "iscmax": 25,
+     "str": 1
+    }
+   ]
+  },
+  {
+   "id": "gw-mod-10ktl3-x",
+   "brand": "Growatt",
+   "model": "MOD 10KTL3-X",
+   "type": "ongrid",
+   "bat": false,
+   "kw": 10,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 140,
+   "mpMax": 1000,
+   "vStart": 200,
+   "mppt": [
+    {
+     "imax": 13,
+     "iscmax": 16,
+     "str": 1
+    },
+    {
+     "imax": 26,
+     "iscmax": 32,
+     "str": 2
+    }
+   ]
+  },
+  {
+   "id": "gw-mod-15ktl3-x",
+   "brand": "Growatt",
+   "model": "MOD 15KTL3-X",
+   "type": "ongrid",
+   "bat": false,
+   "kw": 15,
+   "ph": 3,
+   "vmax": 1100,
+   "mpMin": 140,
+   "mpMax": 1000,
+   "vStart": 200,
+   "mppt": [
+    {
+     "imax": 13,
+     "iscmax": 16,
+     "str": 1
+    },
+    {
+     "imax": 26,
+     "iscmax": 32,
+     "str": 2
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "brand": "Huawei",
+   "code": "2001",
+   "en": "High String Input Voltage",
+   "uz": "String kuchlanishi juda yuqori",
+   "lvl": "muhim",
+   "cause": [
+    "Stringda panellar soni ko‘p",
+    "Qattiq sovuqda Voc oshib ketgan"
+   ],
+   "fix": [
+    "Invertorni darhol o‘chiring (DC uzgich)",
+    "Ilovadagi String hisobi bilan Voc max ni tekshiring",
+    "Stringdagi panellar sonini kamaytiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2011",
+   "en": "String Reverse Connection",
+   "uz": "String qutblari teskari ulangan",
+   "lvl": "muhim",
+   "cause": [
+    "+ va − simlar almashib qolgan"
+   ],
+   "fix": [
+    "Quyosh yo‘q paytda (kechqurun) yoki tok 0,5 A dan kam bo‘lganda DC uzgichni o‘chiring",
+    "Multimetr bilan qutblarni tekshirib, to‘g‘ri ulang",
+    "Yuklama ostida MC4 ni ajratmang"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2032",
+   "en": "Grid Loss",
+   "uz": "Tarmoq yo‘q",
+   "lvl": "o‘rta",
+   "cause": [
+    "Elektr tarmog‘ida uzilish",
+    "AC avtomat o‘chiq yoki AC kabel uzilgan"
+   ],
+   "fix": [
+    "Tarmoqda kuchlanish borligini tekshiring",
+    "AC avtomat va klemmalarni tekshiring",
+    "Tarmoq tiklanganda invertor o‘zi qayta ishga tushadi"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2033",
+   "en": "Grid Undervoltage",
+   "uz": "Tarmoq kuchlanishi past",
+   "lvl": "o‘rta",
+   "cause": [
+    "Tarmoqda kuchlanish pasaygan",
+    "AC kabel ingichka yoki juda uzun"
+   ],
+   "fix": [
+    "Multimetr bilan faza kuchlanishini o‘lchang",
+    "AC kabel kesimini Kabel kalkulyatorida tekshiring",
+    "Muammo davom etsa, elektr ta’minoti tashkilotiga murojaat qiling"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2034",
+   "en": "Grid Overvoltage",
+   "uz": "Tarmoq kuchlanishi yuqori",
+   "lvl": "o‘rta",
+   "cause": [
+    "Tarmoq kuchlanishi chegaradan yuqori",
+    "AC kabelda kuchlanish tushishi katta (invertor kuchlanishni ko‘taradi)"
+   ],
+   "fix": [
+    "Kuchlanishni o‘lchang (kunduzi, invertor ishlab turganda)",
+    "AC kabel kesimini kattalashtiring",
+    "Grid code sozlamasini tekshiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2036",
+   "en": "Grid Overfrequency",
+   "uz": "Tarmoq chastotasi yuqori",
+   "lvl": "past",
+   "cause": [
+    "Tarmoq chastotasi 50 Hz dan chetga chiqqan"
+   ],
+   "fix": [
+    "Grid code (50 Hz) to‘g‘ri tanlanganini tekshiring",
+    "Ko‘p takrorlansa, tarmoq tashkilotiga murojaat qiling"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2037",
+   "en": "Grid Underfrequency",
+   "uz": "Tarmoq chastotasi past",
+   "lvl": "past",
+   "cause": [
+    "Tarmoq chastotasi pasaygan",
+    "Generator bilan ishlash"
+   ],
+   "fix": [
+    "Grid code sozlamasini tekshiring",
+    "Generatordan ishlayotgan bo‘lsa, chastotasini tekshiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2051",
+   "en": "Abnormal Residual Current",
+   "uz": "Qoldiq (oqish) toki",
+   "lvl": "muhim",
+   "cause": [
+    "DC yoki AC tomonda izolyatsiya shikastlangan",
+    "Namlik"
+   ],
+   "fix": [
+    "AC va DC ni o‘chiring",
+    "Megommetr bilan stringlar izolyatsiyasini tekshiring",
+    "Kabellarni ko‘zdan kechiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2061",
+   "en": "Abnormal Grounding",
+   "uz": "Yerga ulash noto‘g‘ri",
+   "lvl": "muhim",
+   "cause": [
+    "PE simi ulanmagan yoki bo‘sh",
+    "Neytral va PE almashib qolgan"
+   ],
+   "fix": [
+    "Invertor PE klemmasini tekshiring",
+    "Yerga ulash konturi qarshiligini o‘lchang (< 4 Om)",
+    "N va PE to‘g‘ri ulanganini tekshiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2062",
+   "en": "Low Insulation Resistance",
+   "uz": "Izolyatsiya qarshiligi past",
+   "lvl": "muhim",
+   "cause": [
+    "DC kabel izolyatsiyasi shikastlangan yoki tomga ishqalangan",
+    "MC4 konnektor ichiga namlik kirgan",
+    "Yomg‘ir yoki shudringdan keyin vaqtinchalik namlik"
+   ],
+   "fix": [
+    "AC avtomat va DC uzgichni o‘chiring, 5 daqiqa kuting",
+    "Har bir stringni alohida megommetr bilan o‘lchang: + va − yerga nisbatan 1 MOm dan katta bo‘lishi kerak",
+    "Past chiqqan stringda MC4 va kabel izolyatsiyasini ko‘zdan kechiring",
+    "Namlik bo‘lsa — quritib qayta yoqing; takrorlansa, shikastlangan qismni almashtiring"
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "code": "2063",
+   "en": "Cabinet Overtemperature",
+   "uz": "Invertor qizib ketgan",
+   "lvl": "o‘rta",
+   "cause": [
+    "To‘g‘ridan-to‘g‘ri quyosh tushadigan joyda o‘rnatilgan",
+    "Havo aylanishi uchun bo‘sh joy yo‘q"
+   ],
+   "fix": [
+    "Invertorni soyaga o‘tkazing yoki soyabon qiling",
+    "Atrofida 30–50 sm bo‘sh joy qoldiring",
+    "Radiator changini tozalang"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F13",
+   "en": "Working mode change",
+   "uz": "Ish rejimi o‘zgardi",
+   "lvl": "past",
+   "cause": [
+    "Sozlamalarda ish rejimi o‘zgartirilgan",
+    "Tarmoq turi yoki batareya rejimi o‘zgargan"
+   ],
+   "fix": [
+    "Invertorni o‘chirib-yoqing",
+    "Sozlamalar to‘g‘riligini tekshiring"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F18",
+   "en": "AC over current (hardware)",
+   "uz": "AC tomonda ortiqcha tok",
+   "lvl": "muhim",
+   "cause": [
+    "Yuklama juda katta yoki qisqa tutashuv",
+    "Yuklamaga katta ishga tushirish toki (dvigatel, kompressor)"
+   ],
+   "fix": [
+    "Yuklamalarni uzib, invertorni qayta yoqing",
+    "Yuklamalarni birma-bir ulab, sababchisini toping",
+    "Yuklama invertor quvvatidan oshmasligini tekshiring"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F20",
+   "en": "DC over current (hardware)",
+   "uz": "DC tomonda ortiqcha tok",
+   "lvl": "muhim",
+   "cause": [
+    "PV yoki batareya tomonda qisqa tutashuv",
+    "Batareyadan tok keskin oshgan"
+   ],
+   "fix": [
+    "PV va batareya uzgichlarini o‘chiring",
+    "PV kabellar va batareya kabellarini tekshiring",
+    "Qayta yoqing; takrorlansa servisga murojaat qiling"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F23",
+   "en": "AC leakage current",
+   "uz": "AC oqish toki",
+   "lvl": "muhim",
+   "cause": [
+    "PV tomonda izolyatsiya muammosi",
+    "Yerga ulash yaxshi emas"
+   ],
+   "fix": [
+    "PV kabellar izolyatsiyasini megommetr bilan tekshiring",
+    "Yerga ulash simi va konturini tekshiring",
+    "Namlikni bartaraf qiling"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F24",
+   "en": "DC insulation impedance failure",
+   "uz": "DC izolyatsiya qarshiligi past",
+   "lvl": "muhim",
+   "cause": [
+    "Panel yoki DC kabel izolyatsiyasi shikastlangan",
+    "MC4 ga namlik kirgan"
+   ],
+   "fix": [
+    "Stringlarni alohida megommetr bilan o‘lchang (> 1 MOm)",
+    "Panel ramkasi va konstruksiya yerga ulanganini tekshiring",
+    "Shikastlangan kabel yoki MC4 ni almashtiring"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F35",
+   "en": "No AC grid",
+   "uz": "Tarmoq yo‘q",
+   "lvl": "o‘rta",
+   "cause": [
+    "Tarmoqda kuchlanish yo‘q",
+    "GRID klemmasi ulanmagan yoki avtomat o‘chiq"
+   ],
+   "fix": [
+    "Tarmoq kuchlanishini tekshiring",
+    "GRID tomondagi avtomat va kabelni tekshiring",
+    "Off-grid ishlatilsa — bu ogohlantirish normal holat"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F56",
+   "en": "DC busbar voltage too low",
+   "uz": "DC shina kuchlanishi past",
+   "lvl": "o‘rta",
+   "cause": [
+    "Batareya kuchlanishi past yoki zaryadi tugagan",
+    "Batareya kabeli ingichka yoki bo‘sh"
+   ],
+   "fix": [
+    "Batareya kuchlanishini o‘lchang",
+    "Batareya klemmalarini mahkamlang",
+    "Batareyani zaryadlang"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F58",
+   "en": "BMS communication fault",
+   "uz": "BMS bilan aloqa yo‘q",
+   "lvl": "o‘rta",
+   "cause": [
+    "CAN/RS485 kabel noto‘g‘ri ulangan",
+    "Batareya protokoli noto‘g‘ri tanlangan"
+   ],
+   "fix": [
+    "BMS kabeli pinlarini batareya qo‘llanmasi bo‘yicha tekshiring",
+    "Invertorda batareya turini \"Lithium\" va to‘g‘ri protokolni tanlang",
+    "Batareyani o‘chirib-yoqing"
+   ]
+  },
+  {
+   "brand": "Deye",
+   "code": "F64",
+   "en": "Heatsink high temperature",
+   "uz": "Radiator qizib ketgan",
+   "lvl": "o‘rta",
+   "cause": [
+    "Havo aylanishi yomon",
+    "Quyosh tik tushadigan joy",
+    "Ventilyator ishlamayapti"
+   ],
+   "fix": [
+    "Invertor atrofida bo‘sh joy qoldiring",
+    "Ventilyatorni tekshiring va changdan tozalang",
+    "Yuklamani kamaytiring"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "No AC Connection",
+   "en": "No AC Connection",
+   "uz": "Tarmoq ulanmagan",
+   "lvl": "o‘rta",
+   "cause": [
+    "Tarmoq yo‘q yoki AC avtomat o‘chiq",
+    "AC kabel ulanmagan"
+   ],
+   "fix": [
+    "AC avtomatni tekshiring",
+    "AC klemmalarda kuchlanishni o‘lchang"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "AC V Outrange",
+   "en": "AC V Outrange",
+   "uz": "Tarmoq kuchlanishi chegaradan tashqarida",
+   "lvl": "o‘rta",
+   "cause": [
+    "Tarmoq kuchlanishi past yoki yuqori",
+    "AC kabelda katta kuchlanish tushishi"
+   ],
+   "fix": [
+    "Kuchlanishni o‘lchang",
+    "AC kabel kesimini tekshiring",
+    "Grid code (O‘zbekiston: 230/400 V, 50 Hz) sozlamasini tekshiring"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "AC F Outrange",
+   "en": "AC F Outrange",
+   "uz": "Tarmoq chastotasi chegaradan tashqarida",
+   "lvl": "past",
+   "cause": [
+    "Tarmoq chastotasi 50 Hz dan chetga chiqqan"
+   ],
+   "fix": [
+    "Grid code sozlamasini tekshiring",
+    "Ko‘p takrorlansa, tarmoq tashkilotiga murojaat qiling"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "PV Isolation Low",
+   "en": "PV Isolation Low",
+   "uz": "PV izolyatsiyasi past",
+   "lvl": "muhim",
+   "cause": [
+    "DC kabel yoki panel izolyatsiyasi shikastlangan",
+    "Namlik"
+   ],
+   "fix": [
+    "Stringlarni megommetr bilan tekshiring (> 1 MOm)",
+    "MC4 va kabellarni ko‘zdan kechiring",
+    "Yerga ulashni tekshiring"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "Residual I High",
+   "en": "Residual I High",
+   "uz": "Qoldiq tok yuqori",
+   "lvl": "muhim",
+   "cause": [
+    "Izolyatsiya muammosi yoki namlik"
+   ],
+   "fix": [
+    "AC va DC ni o‘chiring",
+    "Izolyatsiyani tekshiring",
+    "Qayta yoqing; takrorlansa servisga murojaat qiling"
+   ]
+  },
+  {
+   "brand": "Growatt",
+   "code": "PV Voltage High",
+   "en": "PV Voltage High",
+   "uz": "PV kuchlanishi yuqori",
+   "lvl": "muhim",
+   "cause": [
+    "Stringda panellar soni ko‘p"
+   ],
+   "fix": [
+    "DC uzgichni darhol o‘chiring",
+    "String hisobi bilan tekshirib, panellar sonini kamaytiring"
+   ]
+  }
+ ]
+}
