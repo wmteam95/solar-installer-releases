@@ -1,7 +1,7 @@
 {
- "version": "2026.12.11",
+ "version": "2026.12.14",
  "minApp": "1.1.0",
- "updated": "11/12/2026",
+ "updated": "14/12/2026",
  "note": "Qiymatlar ishlab chiqaruvchilarning rasmiy datasheet'laridan olingan",
  "panels": [
   {
@@ -146,7 +146,7 @@
    "p": 550,
    "voc": 49.8,
    "vmp": 41.95,
-   "isc": 14,
+   "isc": 13.98,
    "imp": 13.12,
    "bVoc": -0.265,
    "gPmax": -0.34,
@@ -516,9 +516,9 @@
      "str": 1
     },
     {
-     "imax": 26,
-     "iscmax": 32,
-     "str": 2
+     "imax": 13,
+     "iscmax": 16,
+     "str": 1
     }
    ]
   },
@@ -536,14 +536,14 @@
    "vStart": 200,
    "mppt": [
     {
-     "imax": 13,
-     "iscmax": 16,
-     "str": 1
-    },
-    {
      "imax": 26,
      "iscmax": 32,
      "str": 2
+    },
+    {
+     "imax": 13,
+     "iscmax": 16,
+     "str": 1
     }
    ]
   }
